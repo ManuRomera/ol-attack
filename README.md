@@ -90,6 +90,12 @@ git tag v0.2.1 && git push origin v0.2.1    # publica la release (GitHub Actions
 
 <p align="center">Hecho con cariño por <a href="https://github.com/ManuRomera">Manu Romera</a> · Bruma's Rol</p>
 
+## Licencia · License
+
+[MIT](LICENSE) © Manu Romera. El logotipo MR queda fuera.
+
+[MIT](LICENSE) © Manu Romera. The MR logo is not covered.
+
 ---
 
 <p align="center">
